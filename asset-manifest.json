@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tourism-plan/static/css/main.063f535d.css",
+    "main.js": "/tourism-plan/static/js/main.4dbc313b.js",
+    "index.html": "/tourism-plan/index.html",
+    "main.063f535d.css.map": "/tourism-plan/static/css/main.063f535d.css.map",
+    "main.4dbc313b.js.map": "/tourism-plan/static/js/main.4dbc313b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.063f535d.css",
+    "static/js/main.4dbc313b.js"
+  ]
+}
