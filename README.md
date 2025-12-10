@@ -6,7 +6,7 @@ The project showcases beautiful travel destinations, pricing packages, and a cle
 This app demonstrates strong front-end development skills using React components, props, state management, and dynamic rendering.
 
 
-Live Demo:-
+Live Demo:-https://supriyode2002.github.io/tourism-plan/
 
 
 Features
